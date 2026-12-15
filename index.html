@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160d2b">
+<title>Carol Valentina | Portafolio</title>
+<style>
+:root{--bg:#10091f;--pink:#ff78bd;--pink2:#ffb4dc;--purple:#a98bff;--white:#fff7ff;--muted:#d9cce9;--glass:rgba(255,255,255,.105);--line:rgba(255,255,255,.2)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 12% 12%,#713c91 0,transparent 34%),radial-gradient(ellipse at 90% 38%,#662a80 0,transparent 33%),radial-gradient(ellipse at 50% 85%,#38215f 0,transparent 38%),var(--bg);min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.55;background-image:radial-gradient(2px 2px at 20% 30%,#fff 45%,transparent 55%),radial-gradient(1.5px 1.5px at 70% 20%,#fff 45%,transparent 55%),radial-gradient(2px 2px at 85% 70%,#ffd6f0 45%,transparent 55%),radial-gradient(1px 1px at 40% 80%,#fff 45%,transparent 55%);background-size:230px 210px,290px 250px,310px 280px,180px 190px;z-index:-1}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}.nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0;gap:20px}.brand{font-weight:800;letter-spacing:.4px;font-size:1.08rem}.brand span{color:var(--pink)}nav{display:flex;gap:24px;align-items:center;font-size:.9rem;color:var(--muted)}nav a:hover{color:var(--pink2)}.nav-cta,.btn{border:1px solid var(--line);border-radius:999px;padding:11px 19px;background:linear-gradient(110deg,rgba(255,120,189,.9),rgba(169,139,255,.88));color:#210d31;font-weight:750;display:inline-flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;transition:.2s}.btn:hover,.nav-cta:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.ghost{background:rgba(255,255,255,.09);color:var(--white)}.hero{position:relative;margin:42px auto 24px;padding:clamp(28px,5vw,58px);border:1px solid var(--line);border-radius:30px;background:linear-gradient(125deg,rgba(255,255,255,.16),rgba(255,255,255,.055));box-shadow:0 25px 90px rgba(5,0,20,.35),inset 0 1px rgba(255,255,255,.18);backdrop-filter:blur(18px);display:grid;grid-template-columns:1.3fr .7fr;gap:35px;align-items:center;overflow:hidden}.hero:after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:rgba(255,120,189,.18);filter:blur(50px);right:8%;top:5%;pointer-events:none}.eyebrow{color:var(--pink2);font-size:.8rem;text-transform:uppercase;letter-spacing:2px;font-weight:800}.hero h1{font-size:clamp(2.4rem,6vw,4.5rem);line-height:1.02;margin:14px 0}.hero h1 span{background:linear-gradient(90deg,#fff,#ff8bc8,#bba6ff);background-clip:text;color:transparent}.role{font-size:1.3rem;color:#f3d9f0;margin:0 0 14px}.intro{max-width:570px;color:var(--muted);line-height:1.7}.actions{display:flex;flex-wrap:wrap;gap:12px;margin:25px 0}.socials{display:flex;gap:12px;margin-top:20px}.socials a{width:42px;height:42px;border:1px solid var(--line);background:rgba(255,255,255,.1);border-radius:50%;display:grid;place-items:center;font-weight:800}.socials a:hover{background:var(--pink);color:#260d31}.photo-wrap{position:relative;z-index:1;justify-self:center}.photo{width:clamp(190px,26vw,270px);aspect-ratio:1;border-radius:50%;border:5px solid rgba(255,190,225,.8);background:linear-gradient(145deg,#58376f,#211633);box-shadow:0 0 0 10px rgba(255,255,255,.06),0 0 55px rgba(255,120,189,.28);display:grid;place-items:center;overflow:hidden;position:relative}.photo img{width:100%;height:100%;object-fit:cover;display:none}.photo .placeholder{text-align:center;color:#f6d7ed;padding:20px}.placeholder b{display:block;font-size:3rem;margin-bottom:8px}.photo-tools{text-align:center;margin-top:16px}.photo-tools label{cursor:pointer;color:var(--pink2);font-size:.88rem;text-decoration:underline}.photo-tools input{display:none}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin:20px 0 70px}.stat,.card,.contact-panel{border:1px solid var(--line);background:var(--glass);backdrop-filter:blur(14px);border-radius:20px;padding:22px;text-align:center;box-shadow:0 12px 35px rgba(5,0,20,.16)}.stat strong{display:block;font-size:1.7rem;color:var(--pink2)}.stat span{color:var(--muted);font-size:.85rem}.section{padding:20px 0 65px}.section-head{text-align:center;margin-bottom:28px}.section-head .eyebrow{font-size:.72rem}.section h2{font-size:clamp(1.8rem,4vw,2.7rem);margin:8px 0}.section-head p{color:var(--muted)}.about{max-width:780px;margin:auto;text-align:center;color:var(--muted);line-height:1.8}.repo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{text-align:left;transition:.2s}.card:hover{transform:translateY(-5px);border-color:rgba(255,150,210,.65)}.card .code{font-size:1.6rem;color:var(--pink2)}.card h3{margin:13px 0 8px}.card p{color:var(--muted);font-size:.92rem;line-height:1.6;min-height:48px}.tag{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:5px 10px;color:#f6c9e7;font-size:.75rem;margin:4px 4px 12px 0}.card a{color:var(--pink2);font-weight:750;font-size:.9rem}.status{color:var(--muted);font-size:.9rem;text-align:center;margin:18px 0}.contact-panel{display:flex;justify-content:space-between;align-items:center;gap:20px;text-align:left;padding:26px}.contact-panel p{color:var(--muted);margin-bottom:0}.contact-actions{display:flex;flex-wrap:wrap;gap:10px}.footer{text-align:center;padding:28px 0 40px;color:#c7b6d8;font-size:.83rem}.planet{position:absolute;border:1px solid rgba(255,255,255,.25);border-radius:50%;width:75px;height:75px;right:3%;top:22%;box-shadow:inset -12px -8px 18px rgba(0,0,0,.25);background:linear-gradient(135deg,#ffb5dd,#9a71d7);opacity:.35}
+@media(max-width:760px){nav{gap:12px;font-size:.78rem}.nav-cta{display:none}.hero{grid-template-columns:1fr;text-align:center;margin-top:20px}.intro{margin:auto}.actions,.socials{justify-content:center}.photo-wrap{grid-row:1}.photo{width:185px}.stats{gap:9px;margin-bottom:45px}.stat{padding:15px 8px}.stat strong{font-size:1.35rem}.stat span{font-size:.73rem}.repo-grid{grid-template-columns:1fr}.card p{min-height:0}.contact-panel{flex-direction:column;text-align:center}.contact-actions{justify-content:center}}
+@media(max-width:420px){nav a:nth-child(2){display:none}.brand{font-size:.95rem}.hero{padding:25px 18px}.stats{grid-template-columns:1fr}.stat{display:flex;justify-content:center;align-items:center;gap:12px}.stat strong{font-size:1.25rem}}
+</style>
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="#inicio">✦ CAROL<span>.DEV</span></a>
+  <nav aria-label="Navegación principal"><a href="#inicio">Inicio</a><a href="#sobre-mi">Sobre mí</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a></nav>
+  <a class="nav-cta" href="#contacto">Hablemos ✧</a>
+</header>
+<main class="wrap">
+<section class="hero" id="inicio">
+  <div class="planet"></div>
+  <div>
+    <div class="eyebrow">✦ Explorando ideas, creando soluciones</div>
+    <h1>Hola, soy<br><span>Carol Valentina</span></h1>
+    <p class="role">Analista de software</p>
+    <p class="intro">Me apasiona la tecnología y la creación de soluciones digitales. Este es mi espacio para compartir proyectos, aprendizajes y todo lo que voy construyendo en el universo del software.</p>
+    <div class="actions"><a class="btn" href="#contacto">Contactarme ✧</a><a class="btn ghost" href="#proyectos">Ver mis proyectos ↓</a></div>
+    <div class="socials">
+      <a href="https://github.com/PerezVaL1" target="_blank" rel="noopener" aria-label="GitHub">GH</a>
+      <a href="mailto:perezvalentinac9@gmail.com" aria-label="Correo">✉</a>
+      <a href="https://wa.me/?text=Hola%20Carol%2C%20vi%20tu%20portafolio" target="_blank" rel="noopener" aria-label="WhatsApp">☏</a>
+    </div>
+  </div>
+  <div class="photo-wrap">
+    <div class="photo"><div class="placeholder" id="photoPlaceholder" style="display:none"><b>♡</b><span>Tu foto aquí</span></div><img id="profilePhoto" src="https://github.com/PerezVaL1.png" alt="Fotografía de Carol Valentina" style="display:block"></div>
+    <div class="photo-tools"><label for="photoInput">＋ Agregar / cambiar foto</label><input id="photoInput" type="file" accept="image/*"></div>
+  </div>
+</section>
+<section class="stats" aria-label="Resumen">
+  <div class="stat"><strong id="repoCount">—</strong><span>Repositorios públicos</span></div>
+  <div class="stat"><strong>∞</strong><span>Ideas por desarrollar</span></div>
+  <div class="stat"><strong>100%</strong><span>Pasión por aprender</span></div>
+</section>
+<section class="section" id="sobre-mi">
+  <div class="section-head"><div class="eyebrow">Un poco sobre mí</div><h2>Mi universo creativo</h2><p>Cada proyecto es una nueva oportunidad para aprender.</p></div>
+  <p class="about">Soy <b>Carol Valentina Barreto Pérez</b>, <b>Analista de software</b>. Me interesa transformar ideas en experiencias digitales útiles, cuidar los detalles y seguir creciendo en el mundo de la tecnología. Aquí encontrarás una selección de mis repositorios y trabajos.</p>
+</section>
+<section class="section" id="proyectos">
+  <div class="section-head"><div class="eyebrow">Constelación de proyectos</div><h2>Mis repositorios</h2><p>Proyectos públicos de GitHub · <a href="https://github.com/PerezVaL1" target="_blank" rel="noopener" style="color:var(--pink2)">Ver perfil completo ↗</a></p></div>
+  <div class="repo-grid" id="repoGrid">
+    <article class="card"><div class="code">⌘</div><h3>Wireframe</h3><p>Diseño inicial y estructura visual de una interfaz.</p><span class="tag">Diseño UI</span><br><a href="https://perezval1.github.io/WIREFRAME/" target="_blank" rel="noopener">Abrir proyecto ↗</a></article>
+    <article class="card"><div class="code">✧</div><h3>INFOGRAFÍA</h3><p>Contenido visual organizado para comunicar información.</p><span class="tag">Diseño</span><br><a href="https://perezval1.github.io/INFOGRAFIA/" target="_blank" rel="noopener">Abrir proyecto ↗</a></article>
+    <article class="card"><div class="code">‹/›</div><h3>Pseudo clases</h3><p>Práctica de estilos e interacciones utilizando CSS.</p><span class="tag">CSS</span><br><a href="https://perezval1.github.io/PSEUDOCLASES/" target="_blank" rel="noopener">Abrir proyecto ↗</a></article>
+    <article class="card"><div class="code">✎</div><h3>Figma</h3><p>Diseño de interfaces y prototipos digitales.</p><span class="tag">Prototipado</span><br><a href="https://github.com/PerezVaL1/FIGMA/blob/main/I_LOVE_FIGMA.png" target="_blank" rel="noopener">Ver diseño ↗</a></article>
+    <article class="card"><div class="code">⌘</div><h3>My First Website</h3><p>Mi primer sitio web desarrollado como proyecto.</p><span class="tag">Desarrollo web</span><br><a href="https://perezval1.github.io/FIRST_WEBSITE/" target="_blank" rel="noopener">Abrir proyecto ↗</a></article>
+    <article class="card"><div class="code">⌘</div><h3>My Second Website</h3><p>Mi segundo sitio web desarrollado como proyecto.</p><span class="tag">Desarrollo web</span><br><a href="https://perezval1.github.io/SECOND_WEBSITE/" target="_blank" rel="noopener">Abrir proyecto ↗</a></article>
+    <article class="card"><div class="code">⌘</div><h3>My Third Website</h3><p>Mi tercer sitio web desarrollado como proyecto.</p><span class="tag">Desarrollo web</span><br><a href="https://perezval1.github.io/THIRD_WEBSITE/" target="_blank" rel="noopener">Abrir proyecto ↗</a></article>
+  </div>
+  <p class="status" id="repoStatus">Proyectos agregados al portafolio. Los enlaces llevan a tu perfil de GitHub.</p>
+</section>
+<section class="section" id="contacto">
+  <div class="contact-panel"><div><div class="eyebrow">¿Creamos algo increíble?</div><h2>Hablemos ✨</h2><p>Estoy disponible para conectar e intercambiar ideas.</p></div>
+    <div class="contact-actions"><a class="btn" href="mailto:perezvalentinac9@gmail.com">Enviar correo</a><a class="btn ghost" href="https://wa.me/?text=Hola%20Carol%2C%20vi%20tu%20portafolio" target="_blank" rel="noopener">WhatsApp</a><a class="btn ghost" href="https://github.com/PerezVaL1" target="_blank" rel="noopener">GitHub ↗</a></div>
+  </div>
+</section>
+</main>
+<footer class="footer wrap">Hecho con ♡ por Carol Valentina Barreto Pérez · Analista de software</footer>
+<script>
+const photoInput=document.getElementById('photoInput');
+photoInput.addEventListener('change',event=>{
+  const file=event.target.files?.[0];
+  if(!file)return;
+  if(!file.type.startsWith('image/')){alert('Selecciona un archivo de imagen.');return;}
+  const reader=new FileReader();
+  reader.onload=()=>{
+    const img=document.getElementById('profilePhoto');
+    img.src=reader.result;
+    img.style.display='block';
+    document.getElementById('photoPlaceholder').style.display='none';
+  };
+  reader.readAsDataURL(file);
+});
+document.getElementById('repoCount').textContent='6';
+</script>
+</body>
+</html>
