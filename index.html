@@ -23,7 +23,7 @@ a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}.na
 .project-info{padding:19px 20px 21px;display:flex;flex:1;flex-direction:column;align-items:flex-start}
 .project-info p{min-height:54px}
 .project-info .project-link{margin-top:auto;padding-top:12px;color:var(--pink2);font-weight:800;font-size:.9rem}
-.cover-banner{position:absolute;inset:0 0 auto;height:clamp(170px,26vw,285px);z-index:-1;opacity:.42;overflow:hidden}
+.wrap:has(>.cover-banner){position:relative}.cover-banner{position:absolute;top:0;left:50%;transform:translateX(-50%);width:100vw;height:clamp(190px,28vw,310px);z-index:0;opacity:.48;overflow:hidden}.hero,.stats,.section{position:relative;z-index:1}
 .cover-banner img{width:100%;height:100%;object-fit:cover;object-position:center 42%;filter:saturate(.8)}
 .cover-banner:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,9,31,.85),rgba(16,9,31,.3)),linear-gradient(0deg,#10091f,transparent 70%)}
 
